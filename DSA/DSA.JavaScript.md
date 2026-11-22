@@ -487,3 +487,9 @@ var subarraySum = function(nums, k) {
     return count;
 };
 ```
+### Check if All A's Appears Before All B's
+```
+var checkString = function(s) {
+    return !s.includes("ba");
+};
+```
