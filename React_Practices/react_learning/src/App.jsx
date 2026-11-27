@@ -10,6 +10,7 @@ const App =()=>{
       <div className='flex justify-center ' >
        <button onClick={()=> setCount(count +1)} className=' round-2x bg-green-400 color-white'>Click me  </button>
        <h1> {count}</h1>
+        <p> Count down is running..</p>
       </div>
     </div>
   )
