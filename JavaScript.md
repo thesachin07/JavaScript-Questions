@@ -450,3 +450,21 @@ var inorderTraversal = function*(arr) {
     }
 };
 ```
+### Code 19: To find a first pair whose sum is zero
+```
+function getSumPairZero(array)
+{
+  for(let number of array)
+  {
+     for(let i=1; i<array.length; i++)
+     {
+         if(number+array[i]===0)
+         {
+            return [number, array[i]]
+         }
+     }
+  }
+}
+const result = getSumPairZero([-5,-4,-3,-2,-1,0,1,2,3,4,5])
+console.log(result)
+```
